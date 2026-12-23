@@ -30,7 +30,7 @@
 
 ## 作者与组件
 
-小红书 **@孩孩小师** 版权所有。原创部分保留所有权利，未另行授予开源许可。
+[小红书 **@孩孩小师**](https://www.xiaohongshu.com/user/profile/692581fc000000003702a719) 版权所有。原创部分保留所有权利，未另行授予开源许可。
 
 内嵌 [pinyin-pro 3.29.5](https://github.com/zh-lx/pinyin-pro)（MIT）和 [SheetJS CE 0.20.3](https://sheetjs.com/)（Apache-2.0）。许可文本附在 HTML 源文件末尾。
 
